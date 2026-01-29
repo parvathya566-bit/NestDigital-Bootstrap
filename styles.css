@@ -1,0 +1,27 @@
+body{
+    background-color:pink;
+    margin: 10px;
+        color:rgb(246, 3, 84);
+        font-family: 'Times New Roman', Times, serif;
+        
+
+
+}
+div{
+    background-color: rgb(246, 95, 120) ;
+    height: 100px;
+    margin-left: 20px;
+    display: flex;
+    justify-items: center;
+    border-radius: 15px;
+    gap: 15px;
+    align-items: center;
+}h1{
+    text-align: center;
+}
+#p1{
+    color: rgb(89, 45, 131);
+}
+#p2{
+    color: rgb(127, 6, 6);
+}
